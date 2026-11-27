@@ -5,7 +5,7 @@ description: Draft or refine issue trees from conversations, ideas, requirements
 
 # Folio
 
-Shape ideas into actionable issue trees. This skill organizes work; it does not execute the resulting tasks.
+Shape ideas into actionable issue trees. Use [repo-writing](../repo-writing/SKILL.md) when available for issue wording, audience, and the format and placement of requested drafts. Leave implementation to the resulting tasks.
 
 ## Structure
 
@@ -19,24 +19,24 @@ Use up to three levels, with one issue per node:
 
 - Every leaf is a Verse. Verses may stand alone; Epics may contain Canto or Verse nodes; Canto nodes contain Verses. Skip unnecessary levels and duplicate containers.
 - Separate objectives with independent success criteria into different trees; keep contributions to one objective together.
-- Each node must be understandable without the original conversation, with its own scope and observable acceptance. Parent acceptance verifies the combined outcome, beyond counting closed children.
+- Identify each node's level and give it enough context, scope, and observable acceptance to stand on its own. Parent acceptance verifies the combined outcome, beyond counting closed children.
 - Give siblings distinct responsibilities and independently verifiable results. Prefer complete, narrow behavior over implementation layers.
 
 ## Shape the work
 
 Use the supplied sources, relevant existing issues, and project state to identify remaining work. Distinguish confirmed requirements from alternatives, rejected ideas, and your suggestions; suggestions do not automatically become scope.
 
-Reuse issues with matching outcomes, preserving identities and history through revisions or regrouping. Avoid duplicating completed work. Keep essential context in each issue; link supporting detail.
+Reuse issues with matching outcomes, preserving identities and history through revisions or regrouping. Avoid duplicating completed work.
 
 Check coverage, overlapping responsibilities, acceptance, and dependency cycles. Present the tree and new or revised bodies, distinguishing additions, changes, and unresolved scope. Use descriptive linked titles and stable identifiers.
 
 ### Exploration belongs to implementation
 
-Put research, prototyping, and design decisions in the relevant Verse's **Preparation** section. For example, investigating expiry semantics belongs inside implementing expiring share links. Exploration is never a standalone issue or sufficient acceptance for a Verse.
+Treat research, prototyping, and design decisions as preparation for the relevant Verse. For example, investigating expiry semantics belongs inside implementing expiring share links. Exploration is never a standalone issue or sufficient acceptance for a Verse.
 
 Assign shared exploration to the implementation task that first needs it; others reference its findings. Do not merge unrelated implementation goals to house research.
 
-Unbounded work stays in the nearest parent's **Pending** notes, or draft notes if no tree exists. Ask about missing scope, acceptance, or decisions requiring user input. Do not invent tasks or publish empty branches.
+Keep unbounded work pending until its scope and acceptance are clear. Ask about decisions requiring user input. Do not invent tasks or publish empty branches.
 
 ### Relationships
 
@@ -50,35 +50,6 @@ Allow cross-tree links; keep shared work in one canonical issue. Independent acc
 
 Resolve the destination from user instruction, project conventions, then repository and tool context, in that order. Reference URLs are sources unless designated as targets. Verify the project and issue availability; do not guess between forks, upstream, or multiple projects.
 
-If the destination is unclear or inaccessible, retain Markdown drafts and explain what publication needs. Ask for a destination only when needed to publish; do not silently switch an explicitly chosen target.
+If the destination is unclear or inaccessible, keep the issues in draft and explain what publication needs. Ask for a destination only when needed to publish; do not silently switch an explicitly chosen target.
 
 Publish or update tracker issues only when requested, honoring existing authorization. Create missing nodes, then link them by real identifiers. Prefer native relationships; otherwise use named links in bodies. Report verified links and partial completion. Pause on uncertain write results and reconcile before retrying.
-
-For requested local files, use one file per issue with stable identifiers and relative links, following project conventions.
-
-## Node template
-
-Omit optional sections and unused relationships. Add **Pending** to parents as needed. Follow the user's or project's language; retain the level names.
-
-```markdown
-# <Outcome-oriented title>
-
-**Level:** Epic | Canto | Verse
-
-## Context
-Necessary background, sources, and established constraints.
-
-## Scope
-The result to deliver and its boundaries.
-
-## Preparation
-Optional: questions or investigations needed to implement this Verse.
-
-## Acceptance
-- [ ] Observable result and how to verify it.
-
-## Relationships
-- Parent: <title and reference>
-- Blocked by: <title and reference> — <required result>
-- Related: <title and reference>
-```

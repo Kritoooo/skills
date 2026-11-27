@@ -5,22 +5,13 @@ description: Implement a defined requirement, spec, issue, or plan using a livin
 
 # Implement
 
-Carry the requested work through implementation and verification. Keep the process proportional to the task; follow explicit user constraints and applicable repository instructions.
+Carry the requested work through implementation and verification. Keep the process proportional to the task and follow applicable repository instructions. For plan placement and format, documentation edits, and requested commit or PR text, use [repo-writing](../repo-writing/SKILL.md) when available.
 
 ## Execution plan
 
 Read the relevant code and repository guidance. Before implementation, turn acceptance criteria into concrete examples of success, important boundaries, and failure behavior; identify the public interfaces to observe. Record these in the plan and derive final validation commands from project scripts, validation docs, and CI.
 
-Use the repository's execution-plan mechanism, including its format, location, and lifecycle. An equivalent task record is sufficient. Reuse one plan for the same objective across implementation, fixes, and validation.
-
-When no convention exists, create a short plan at `docs/exec_plans/active/YYYYMMDD-short-slug.md` containing:
-
-- **Goal and acceptance:** intended behavior, scope boundaries, and completion criteria.
-- **Approach:** relevant paths, constraints, ordered steps, and key decisions with reasons; recovery points when needed.
-- **Progress:** completed work, current state, blockers, and next step.
-- **Validation:** planned commands and acceptance checks, then actual results and gaps.
-
-Keep enough context to resume without the chat history; link existing specs. Update at milestones, decisions, blockers, or handoff, not after every edit. Continue within the authorized scope without adding a plan-approval step.
+Reuse one plan or equivalent task record for the same objective. Capture the goal and acceptance, approach and key decisions, progress and next step, and validation results or gaps. Update it at meaningful milestones so someone can resume without the chat history. Continue within the authorized scope.
 
 ## Implementation
 
@@ -46,6 +37,6 @@ If required validation is blocked or fails for an unrelated reason, record the c
 
 ## Completion
 
-Record results and limitations in the plan. Follow repository completion rules; with the fallback layout, move the plan to `docs/exec_plans/completed/` only when agreed work and required validation are complete. Update affected links and stable documentation.
+Record results and limitations in the plan. Close it only when the agreed work and required validation are complete. Update affected documentation.
 
 Report what changed, the plan's location, and what validation passed, failed, or could not run. Commit, push, or publish only when requested or already authorized.
