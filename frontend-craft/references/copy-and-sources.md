@@ -1,6 +1,8 @@
-# Copy calibration and sources
+# Product copy and examples
 
-Use these examples to distinguish instructions for the builder from information needed by the person using the product. Judge text in context; these are examples, not banned phrases.
+Give each line a job in the current task. Name actions after their result, use the audience's vocabulary, and keep terms consistent across screens. Preserve guidance about requirements, costs, permissions, and recovery. Ground product claims and state messages in actual behavior.
+
+Keep prompts, implementation notes, and design rationale in developer communication, including for prototypes. Check headings, labels, placeholders, tooltips, and accessible names for text that describes how the interface was built. Use the surrounding interaction to judge each example below.
 
 | Builder's requirement | Unhelpful text on screen | Better treatment |
 | --- | --- | --- |
