@@ -1,11 +1,11 @@
 # Interaction and motion
 
-Follow one task from intent to outcome. Handle predictable steps automatically, let people correct inferred defaults, and reveal secondary choices when they become relevant. Keep frequent actions easy to reach and consistent across views.
+Ask what each step lets someone decide or control. Reuse known information, make inferred defaults easy to correct, and keep consequential choices explicit. Keep frequent actions within reach. Reveal advanced options as needed. If a hidden setting changes the outcome, show its effect before submission.
 
-Give feedback where the action happened. An editor can show save status beside the document while the person keeps typing. Distinguish pending work from confirmed success. Give empty and failure states a useful next step and preserve entered work when recovery is possible. Make reversible actions easy to undo. Give actions with lasting consequences deliberate placement and clear wording.
+Give feedback where the action happened. Distinguish pending work from confirmed success. For empty and error states, offer a useful next step. Preserve input during recovery and make reversible actions easy to undo.
 
-Look at what changes along the way, from a panel opening to a count updating. Use an instant update when the result is clear. If someone might lose track of a moved item, a brief transition can show where it went. Reuse timing and easing for related changes, and keep repeated actions quick.
+Use a brief transition when it helps people track what moved or changed. Keep repeated actions quick, use consistent timing for related changes, and make the outcome equally clear with reduced motion.
 
-Dragging and resizing should track the input. If someone reverses a transition halfway through, continue from the current position. With reduced motion enabled, keep the outcome equally clear.
+Dragging and resizing should track the input. If a transition reverses halfway through, continue from its current position.
 
-Try the interaction with relevant keyboard and touch input. Check where focus goes, whether feedback interrupts ongoing work, and whether state changes cause flicker, shifting controls, or clipped content. For motion-heavy flows, measure frame times with realistic content and repeated input. A rapidly reopened panel or a busy list often reveals issues that a single click misses.
+Try relevant keyboard and touch interactions. Check focus, interruptions, shifting controls, and clipped content. Rapidly reopening a panel or updating a busy list can expose problems a single click misses. For motion-heavy flows, measure frame times with representative content.
